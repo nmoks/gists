@@ -1,0 +1,63 @@
+Spring AI Repositories
+==================================================
+
+1. jeecgboot/JeecgBoot
+   https://github.com/jeecgboot/JeecgBoot
+
+2. YunaiV/ruoyi-vue-pro
+   https://github.com/YunaiV/ruoyi-vue-pro
+
+3. Dujltqzv/Some-Many-Books
+   https://github.com/Dujltqzv/Some-Many-Books
+
+4. YunaiV/yudao-cloud
+   https://github.com/YunaiV/yudao-cloud
+
+5. liyupi/ai-guide
+   https://github.com/liyupi/ai-guide
+
+6. alibaba/spring-ai-alibaba
+   https://github.com/alibaba/spring-ai-alibaba
+
+7. spring-projects/spring-ai
+   https://github.com/spring-projects/spring-ai
+
+8. pig-mesh/pig
+   https://github.com/pig-mesh/pig
+
+9. liyupi/mianshiya
+   https://github.com/liyupi/mianshiya
+
+10. Atmosphere/atmosphere
+   https://github.com/Atmosphere/atmosphere
+
+11. modelcontextprotocol/java-sdk
+   https://github.com/modelcontextprotocol/java-sdk
+
+12. cirosantilli/china-dictatorship
+   https://github.com/cirosantilli/china-dictatorship
+
+13. spring-ai-alibaba/examples
+   https://github.com/spring-ai-alibaba/examples
+
+14. hncboy/ai-beehive
+   https://github.com/hncboy/ai-beehive
+
+15. liyupi/yu-ai-agent
+   https://github.com/liyupi/yu-ai-agent
+
+16. ModelEngine-Group/fit-framework
+   https://github.com/ModelEngine-Group/fit-framework
+
+17. Snailclimb/interview-guide
+   https://github.com/Snailclimb/interview-guide
+
+18. gege-circle/.github
+   https://github.com/gege-circle/.github
+
+19. spring-ai-alibaba/DataAgent
+   https://github.com/spring-ai-alibaba/DataAgent
+
+20. thinkgem/jeesite5
+   https://github.com/thinkgem/jeesite5
+
