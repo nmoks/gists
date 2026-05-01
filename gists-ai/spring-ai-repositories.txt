@@ -1,0 +1,83 @@
+spring-ai Repositories
+==================================================
+
+1. jeecgboot/JeecgBoot
+   https://github.com/jeecgboot/JeecgBoot
+   ⭐ 46,059 stars
+
+2. YunaiV/ruoyi-vue-pro
+   https://github.com/YunaiV/ruoyi-vue-pro
+   ⭐ 36,899 stars
+
+3. Dujltqzv/Some-Many-Books
+   https://github.com/Dujltqzv/Some-Many-Books
+   ⭐ 19,378 stars
+
+4. YunaiV/yudao-cloud
+   https://github.com/YunaiV/yudao-cloud
+   ⭐ 18,876 stars
+
+5. liyupi/ai-guide
+   https://github.com/liyupi/ai-guide
+   ⭐ 12,889 stars
+
+6. alibaba/spring-ai-alibaba
+   https://github.com/alibaba/spring-ai-alibaba
+   ⭐ 9,446 stars
+
+7. spring-projects/spring-ai
+   https://github.com/spring-projects/spring-ai
+   ⭐ 8,622 stars
+
+8. pig-mesh/pig
+   https://github.com/pig-mesh/pig
+   ⭐ 6,619 stars
+
+9. liyupi/mianshiya
+   https://github.com/liyupi/mianshiya
+   ⭐ 5,375 stars
+
+10. Atmosphere/atmosphere
+   https://github.com/Atmosphere/atmosphere
+   ⭐ 3,758 stars
+
+11. modelcontextprotocol/java-sdk
+   https://github.com/modelcontextprotocol/java-sdk
+   ⭐ 3,390 stars
+
+12. cirosantilli/china-dictatorship
+   https://github.com/cirosantilli/china-dictatorship
+   ⭐ 2,960 stars
+
+13. spring-ai-alibaba/examples
+   https://github.com/spring-ai-alibaba/examples
+   ⭐ 2,613 stars
+
+14. hncboy/ai-beehive
+   https://github.com/hncboy/ai-beehive
+   ⭐ 2,223 stars
+
+15. liyupi/yu-ai-agent
+   https://github.com/liyupi/yu-ai-agent
+   ⭐ 2,188 stars
+
+16. ModelEngine-Group/fit-framework
+   https://github.com/ModelEngine-Group/fit-framework
+   ⭐ 2,111 stars
+
+17. Snailclimb/interview-guide
+   https://github.com/Snailclimb/interview-guide
+   ⭐ 1,917 stars
+
+18. gege-circle/.github
+   https://github.com/gege-circle/.github
+   ⭐ 1,863 stars
+
+19. spring-ai-alibaba/DataAgent
+   https://github.com/spring-ai-alibaba/DataAgent
+   ⭐ 1,830 stars
+
+20. thinkgem/jeesite5
+   https://github.com/thinkgem/jeesite5
+   ⭐ 1,792 stars
+
